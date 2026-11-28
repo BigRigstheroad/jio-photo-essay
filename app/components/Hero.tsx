@@ -41,7 +41,7 @@ export default function Hero({ src, title, subtitle }: HeroProps) {
               src={src}
               alt="Hero background"
               fill
-              quality={90}
+              quality={80}
               draggable={false}
               className="object-contain z-0"
               sizes="100vw"
