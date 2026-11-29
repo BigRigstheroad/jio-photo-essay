@@ -94,7 +94,7 @@ export default function ScrollVideoOverlay({
             <video
               ref={videoRef}
               src={participantVideoSrc}
-              preload="metadata"
+              preload="none"
               controls
               playsInline
               loop

@@ -10,7 +10,7 @@ export default function VideoBlocks({
       <video
         src={src}
         controls
-        preload="metadata"
+        preload="none"
         playsInline
         muted
         className="w-full aspect-video bg-black shadow-lg"
