@@ -34,7 +34,7 @@ export default function Hero({ src, title, subtitle }: HeroProps) {
           <motion.div
             initial={{ opacity: 0.01 }}
             animate={{ opacity: 1 }}
-            transition={{ duration: 3, ease: "easeOut" }}
+            transition={{ duration: 1.5, ease: "easeOut" }}
             className="absolute inset-0 w-full h-full z-0"
           >
             <Image
