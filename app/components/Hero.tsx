@@ -32,16 +32,16 @@ export default function Hero({ src, title, subtitle }: HeroProps) {
           <div className="pointer-events-none absolute top-full inset-x-[-50vw] h-[50vh] bg-linear-to-t from-offblack via-neutral-900 to-theme-black z-0" />
 
           <motion.div
-            initial={{ opacity: 0 }}
+            initial={{ opacity: 0.01 }}
             animate={{ opacity: 1 }}
-            transition={{ duration: 3, ease: "easeOut" }}
+            transition={{ duration: 1.5, ease: "easeOut" }}
             className="absolute inset-0 w-full h-full z-0"
           >
             <Image
               src={src}
               alt="Hero background"
               fill
-              quality={90}
+              quality={80}
               draggable={false}
               className="object-contain z-0"
               sizes="100vw"

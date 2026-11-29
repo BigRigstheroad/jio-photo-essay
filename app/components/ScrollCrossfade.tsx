@@ -135,7 +135,7 @@ function AuthorImageLayer({
         src={src}
         alt={`Crossfade layer ${beatIndex + 1}`}
         fill
-        quality={90}
+        quality={80}
         draggable={false}
         className="object-contain z-0"
         sizes="100vw"
@@ -299,7 +299,7 @@ function ParticipantCardLayer({
               alt={step.caption || "Participant perspective"}
               width={0}
               height={0}
-              quality={90}
+              quality={80}
               draggable={false}
               style={{ width: "auto", height: "auto" }}
               className="max-w-[82vw] sm:max-w-sm md:max-w-md max-h-[48vh] md:max-h-[55vh] object-contain bg-offblack"
@@ -309,7 +309,7 @@ function ParticipantCardLayer({
             <video
               ref={videoRef}
               src={step.src}
-              preload="metadata"
+              preload="none"
               controls
               playsInline
               loop
@@ -371,7 +371,7 @@ export default function ScrollCrossfade({
             src={steps[0].src}
             alt="Crossfade base layer"
             fill
-            quality={90}
+            quality={80}
             draggable={false}
             className="object-contain z-0"
             sizes="100vw"

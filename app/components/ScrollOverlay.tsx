@@ -52,7 +52,7 @@ export default function ScrollOverlay({
           src={authorImg1}
           alt="Author's perspective background 1"
           fill
-          quality={90}
+          quality={80}
           className="object-contain z-0"
           sizes="100vw"
         />
@@ -66,7 +66,7 @@ export default function ScrollOverlay({
               src={authorImg2}
               alt="Author's perspective background 2"
               fill
-              quality={90}
+              quality={80}
               className="object-contain z-0"
               sizes="100vw"
             />
@@ -88,7 +88,7 @@ export default function ScrollOverlay({
               alt="Participant's perspective overlay"
               width={participantWidth}
               height={participantHeight}
-              quality={90}
+              quality={80}
               className="w-auto h-auto max-w-[78vw] sm:max-w-xs md:max-w-sm max-h-[50vh] md:max-h-[55vh] object-contain bg-black"
               sizes="(max-width: 768px) 78vw, 384px"
             />
