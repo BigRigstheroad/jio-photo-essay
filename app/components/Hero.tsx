@@ -32,7 +32,7 @@ export default function Hero({ src, title, subtitle }: HeroProps) {
           <div className="pointer-events-none absolute top-full inset-x-[-50vw] h-[50vh] bg-linear-to-t from-offblack via-neutral-900 to-theme-black z-0" />
 
           <motion.div
-            initial={{ opacity: 0 }}
+            initial={{ opacity: 0.1 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 3, ease: "easeOut" }}
             className="absolute inset-0 w-full h-full z-0"
