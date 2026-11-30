@@ -309,7 +309,7 @@ function ParticipantCardLayer({
             <video
               ref={videoRef}
               src={step.src}
-              preload="metadata"
+              preload="none"
               controls
               playsInline
               loop

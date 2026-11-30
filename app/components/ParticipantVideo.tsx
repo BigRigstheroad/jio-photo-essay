@@ -32,7 +32,7 @@ export function ParticipantVideo({
         <video
           ref={videoRef}
           src={src}
-          preload="metadata"
+          preload="none"
           controls
           playsInline
           loop
