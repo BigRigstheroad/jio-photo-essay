@@ -245,7 +245,7 @@ const essayContent: EssayBlock[] = [
       },
       {
         kind: "participant-video",
-        src: "/videos/14-compressed.mp4",
+        src: "/videos/14-compressed-1.mp4",
         copyright: "© Rickys Cutin 2026 | ‘Makigduyog sa Yuta’",
         caption: {
           EN: "“It only takes ten minutes to fully cook rice on this stove. I’ve been planning to make this [stove] for a while, because LPG tanks are expensive these days. Buying used oil from an auto shop is much cheaper.”",
