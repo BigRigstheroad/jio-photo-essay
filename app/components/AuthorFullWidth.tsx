@@ -33,7 +33,7 @@ export default function AuthorFullWidth({
             src={src}
             alt={caption || "Author perspective"}
             fill
-            quality={80}
+            quality={90}
             draggable={false}
             className="object-contain z-0"
             sizes="100vw"

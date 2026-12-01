@@ -30,7 +30,7 @@ export function AuthorPhoto({
             src={src}
             alt={alt}
             fill
-            quality={80}
+            quality={90}
             draggable={false}
             className="object-contain"
             sizes="(max-width: 768px) 100vw, (max-width: 1200px) 768px, 896px"
@@ -71,7 +71,7 @@ export function ParticipantPhoto({
             src={src}
             alt={alt}
             fill
-            quality={80}
+            quality={90}
             draggable={false}
             className="object-cover"
             sizes="(max-width: 768px) 85vw, 448px"

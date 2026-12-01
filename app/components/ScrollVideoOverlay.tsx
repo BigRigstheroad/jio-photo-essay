@@ -59,7 +59,7 @@ export default function ScrollVideoOverlay({
           src={authorImg1}
           alt="Author's perspective background 1"
           fill
-          quality={80}
+          quality={90}
           className="object-contain z-0"
           sizes="100vw"
         />
@@ -73,7 +73,7 @@ export default function ScrollVideoOverlay({
               src={authorImg2}
               alt="Author's perspective background 2"
               fill
-              quality={80}
+              quality={90}
               className="object-contain z-0"
               sizes="100vw"
             />
