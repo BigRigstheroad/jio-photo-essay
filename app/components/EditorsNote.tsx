@@ -25,9 +25,9 @@ export default function EditorsNote({
   return (
     <section
       aria-labelledby="editors-note-title"
-      className="w-full bg-black border-b border-white/10 py-10 md:py-14 select-none"
+      className="w-full border-b border-white/10 py-10 md:py-14 px-5 select-none"
     >
-      <div className="max-w-2xl mx-auto px-5 space-y-4 md:space-y-6">
+      <div className="max-w-2xl mx-auto bg-black p-6 sm:p-8 md:p-10 space-y-4 md:space-y-6">
         <h2
           id="editors-note-title"
           className="font-montserrat font-bold text-theme-white text-2xl leading-snug"
