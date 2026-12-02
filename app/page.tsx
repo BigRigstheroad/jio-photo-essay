@@ -2,6 +2,7 @@
 import { useState, useMemo } from "react"
 import Hero from "@/app/components/Hero"
 import LanguageToggle, { Language } from "@/app/components/LanguageToggle"
+import EditorsNote from "./components/EditorsNote"
 import AuthorFullWidth from "@/app/components/AuthorFullWidth"
 import { AuthorPhoto, ParticipantPhoto } from "@/app/components/PhotoBlocks"
 import ScrollCrossfade, {
@@ -77,6 +78,22 @@ type EssayBlock =
 const heroSubtitle: LocalizedString = {
   EN: "The Lives of Bukidnon Farmers Amid Changing Climates",
   CEB: "Ang Kinabuhi sa mga Mag-uuma sa Bukidnon Taliwala sa Nag-usab-usab nga Klima",
+}
+
+const editorsNoteTitle: Record<Language, string> = {
+  EN: "Editor's Note",
+  CEB: "Editor's Note",
+}
+
+const editorsNoteContent: Record<Language, string[]> = {
+  EN: [
+    "Lorem ipsum sit dolor amet. Lorem ipsum sit dolor amet.",
+    "Lorem ipsum sit dolor amet. Lorem ipsum sit dolor amet.",
+  ],
+  CEB: [
+    "Lorem ipsum sit dolor amet. Lorem ipsum sit dolor amet.",
+    "Lorem ipsum sit dolor amet. Lorem ipsum sit dolor amet.",
+  ],
 }
 
 const essayContent: EssayBlock[] = [
@@ -491,6 +508,13 @@ export default function Home() {
       <LanguageToggle
         activeLang={activeLang}
         setActiveLang={setActiveLang}
+      />
+
+      <EditorsNote
+        activeLang={activeLang}
+        title={editorsNoteTitle}
+        items={editorsNoteContent}
+        variant="lines" // Change to "bullets" if client prefers bulleted items
       />
 
       <article className="">
