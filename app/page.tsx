@@ -81,18 +81,28 @@ const heroSubtitle: LocalizedString = {
 }
 
 const editorsNoteTitle: Record<Language, string> = {
-  EN: "Editor's Note",
-  CEB: "Editor's Note",
+  EN: "HOW WE ‘MAKIGDUYOG’",
+  CEB: "GIUNSA NATO ANG ‘MAKIGDUYOG’",
 }
 
 const editorsNoteContent: Record<Language, string[]> = {
   EN: [
-    "Lorem ipsum sit dolor amet. Lorem ipsum sit dolor amet.",
-    "Lorem ipsum sit dolor amet. Lorem ipsum sit dolor amet.",
+    "This photo essay uses methods from participatory photography. Adapted from Photovoice, an academic theory published by Wang and Burris in 1997, I invited the farm communities I visited to produce and share images showing their daily lives amid climate change.",
+    "I wanted to collaborate with the farmers; let them tell their own story. Their own smartphones were their cameras.",
+    "They returned with their images. Most of which they took while I wasn’t around, a few before the project even began. Some would explain their images on the spot for me to take note of, some wrote their own captions, others provided no caption at all.",
+    "Through our images, we could talk, learn about, and reflect on the farm community’s experiences.",
+    "The use of color in the photographs was also considered.",
+    "My images are in black-and-white, and the participants’ images are in color.",
+    "This visual treatment not only serves to distinguish who took a certain image. I chose to shoot in Black-and-white to help immerse myself into the bare truths of these people. On the other hand, I let the participants shoot in color to emphasize their perspectives as insiders of the farmland.",
   ],
   CEB: [
-    "Lorem ipsum sit dolor amet. Lorem ipsum sit dolor amet.",
-    "Lorem ipsum sit dolor amet. Lorem ipsum sit dolor amet.",
+    "Kini nga photo essay naggamit ug mga pamaagi gikan sa participatory photography. Gikuha gikan sa Photovoice, usa ka akademikong teorya nga gipatik ni Wang ug Burris niadtong 1997, gidapit nako ang mga komunidad sa umahan nga akong gibisitahan sa paghimo ug pagpaambit sa mga hulagway nga nagpakita sa ilang adlaw-adlaw nga kinabuhi taliwala sa pagbag-o sa klima.",
+    "Gusto kong makigtambayayong sa mga mag-uuma; pasagdi sila nga mosulti sa ilang kaugalingong istorya. Ang ilang kaugalingong mga smartphone mao ang ilang mga kamera.",
+    "Nibalik sila dala ang ilang mga hulagway. Kadaghanan niini ilang gikuha samtang wala ako, pipila sa wala pa magsugod ang proyekto. Ang uban mopasabot dayon sa ilang mga hulagway aron akong mamatikdan, ang uban nagsulat sa ilang kaugalingong mga caption, ang uban wala gyud mohatag og caption.",
+    "Pinaagi sa among mga imahe, kami makaistorya, makakat-on, ug makapamalandong sa mga kasinatian sa komunidad sa umahan.",
+    "Gikonsiderar usab ang paggamit sa kolor sa mga litrato.",
+    "Itom ug puti ang akong mga hulagway, ug ang sa mga partisipante kay dekolor.",
+    "Kining biswal nga pag-atiman dili lang magsilbi aron mailhan kung kinsa ang nagkuha sa usa ka piho nga imahe. Gipili nako ang pagkuha og litrato nga itom ug puti aron matabangan ang akong kaugalingon nga masuhid ang hubo nga kamatuoran niining mga tawhana. Sa laing bahin, gitugotan nako ang mga partisipante nga magkuha og litrato nga kolor aron ipasiugda ang ilang mga panan-aw isip mga tawo sa sulod sa yuta sa umahan.",
   ],
 }
 
@@ -105,18 +115,24 @@ const essayContent: EssayBlock[] = [
       EN: [
         "I consider myself an outsider to farm life.",
         "I’m only able to catch glimpses of it whenever my father, a farmer, would let me spend vacations in his hometown of Manolo Fortich, Bukidnon. Thousands of farmers inhabit, till, and sow the lands of the municipality’s rolling grassy hills.",
-        "Bukidnon is often called “the Food Basket of Mindanao”; the province emerged as the Philippines’ top agricultural producer in 2025, securing PhP 162.34 billion worth in agriculture and fisheries production, the Philippine Statistics Authority reports.",
-        "But underneath the big numbers lies stories of struggle. Many of Manolo Fortich’s farmers continue to suffer from high production costs, and shortchanging by traders perpetuated by import-reliant policies.",
-        "Their struggle is further compounded by the ongoing impacts of climate change, as a sector dependent on the climate. And a very strong El Niño climate pattern has placed this way of life in greater precarity.",
-        "In April 2026, the Philippine Atmospheric Geophysical and Astronomical Services Administration (PAGASA) issued an El Niño Alert, warning that “an increased possibility of drier-than-usual conditions” would emerge in the midyear. And in September, PAGASA declared that the phenomenon is expected to develop into a “very strong”, or as some would even call it, “Super” El Niño in the last months of 2026.",
+        "Bukidnon is even called “the Food Basket of Mindanao” for its high agricultural production. But underneath the food basket lies stories of struggle. Many of Manolo Fortich’s farmers continue to suffer from high production costs, and shortchanging by traders perpetuated by import-reliant policies.",
+        "Their struggle is further compounded by the ongoing impacts of climate change, as a sector dependent on the climate. And a very strong climate event has placed this way of life in greater precarity.",
+        "In April 2026, the Philippine Atmospheric Geophysical and Astronomical Services Administration (PAGASA) issued an El Niño Alert.",
+        "El Niño is a natural climate pattern where warmer-than-usual sea surface temperatures build in the central and eastern equatorial Pacific. Typically, this means a greater likelihood of below-normal rainfall conditions across the Philippines.",
+        "Historically, agriculture-dependent households, including those in Mindanao, are part of the groups mainly affected by El Niño, the United Nations Office for Disaster Risk Reduction (UNDRR) writes.",
+        "According to a Philippine El Niño Climate Impact Outlook by UNDRR, in the previous El Niño event from 2023–2024, nationwide agricultural losses exceeded PHP15 billion. It was the result of recurrent drought, disrupted planting and irrigation.",
+        "El Niño has returned. And in September 2026, PAGASA declared that the phenomenon is expected to develop into a “very strong”, or as some would even call it, “Super” El Niño in the last months of 2026.",
       ],
       CEB: [
         "Giisip nako ang akong kaugalingon nga usa ka tagagawas sa kinabuhi sa umahan.",
         "Makakita ra ko ani matag higayon nga tugotan ko sa akong amahan, nga usa ka mag-uuma, nga mobakasyon sa iyang lungsod sa Manolo Fortich, Bukidnon. Liboan ka mga mag-uuma ang nagpuyo, nag-uma, ug nagpugas sa mga yuta sa kabukiran sa munisipyo.",
-        "Ang Bukidnon kanunay gitawag nga “Food Basket sa Mindanao”; ang probinsya migawas nga nanguna nga prodyuser sa agrikultura sa Pilipinas kaniadtong 2025, nga nakakuha og PhP 162.34 bilyon nga kantidad sa produksiyon sa agrikultura ug pangisda, sumala sa taho sa Philippine Statistics Authority.",
-        "Apan ubos sa listahan sa mga nanguna nga numero anaa ang mga istorya sa kalisud. Daghan sa mga mag-uuma sa Manolo Fortich ang padayon nga nag-antos sa taas nga gasto sa produksiyon, ug sa kakulang sa mga palaliton nga gipadayon sa mga palisiya nga nagsalig sa importasyon.",
-        "Ang ilang kalisod gipasamot pa sa nagpadayon nga mga epekto sa pagbag-o sa klima, isip usa ka sektor nga nagsalig sa klima. Ug ang kusog nga sumbanan sa klima sa El Niño nagbutang niini nga paagi sa kinabuhi sa mas delikado nga kahimtang.",
-        "Niadtong Abril 2026, ang Philippine Atmospheric Geophysical and Astronomical Services Administration (PAGASA) nagpagawas og El Niño Alert, nga nagpasidaan nga “mas dako ang posibilidad sa mas uga nga mga kondisyon kaysa naandan” nga motumaw sa tunga-tunga sa tuig. Ug niadtong Septyembre, gideklarar sa PAGASA nga ang panghitabo gilauman nga molambo ngadto sa usa ka “kusog kaayo”, o sama sa pagtawag niini sa uban, “Super” El Niño sa katapusang mga bulan sa 2026.",
+        "Ang Bukidnon gitawag gani nga “Food Basket sa Mindanao” tungod sa taas nga produksiyon niini sa agrikultura. Apan sa ilawom sa food basket anaa ang mga istorya sa kalisod. Daghan sa mga mag-uuma sa Manolo Fortich ang padayon nga nag-antos sa taas nga gasto sa produksiyon, ug sa kakulang sa mga palaliton nga gipadayon sa mga palisiya nga nagsalig sa importasyon.",
+        "Ang ilang pakigbisog gipasamot pa sa nagpadayon nga mga epekto sa pagbag-o sa klima, isip usa ka sektor nga nagsalig sa klima. Ug usa ka kusog nga panghitabo sa klima ang nagbutang niini nga paagi sa kinabuhi sa mas delikado nga kahimtang.",
+        "Niadtong Abril 2026, ang Philippine Atmospheric Geophysical and Astronomical Services Administration (PAGASA) nagpagula ug El Niño Alert.",
+        "Ang El Niño usa ka natural nga sumbanan sa klima diin ang mas init kay sa naandan nga temperatura sa ibabaw sa dagat mosaka sa sentral ug sidlakang ekwador nga Pasipiko. Kasagaran, kini nagpasabot ug mas dako nga posibilidad sa ubos sa normal nga mga kondisyon sa pag-ulan sa tibuok Pilipinas.",
+        "Sa kasaysayan, ang mga panimalay nga nagsalig sa agrikultura, lakip na kadtong naa sa Mindanao, kabahin sa mga grupo nga pangunang naapektuhan sa El Niño, misulat ang United Nations Office for Disaster Risk Reduction (UNDRR).",
+        "Sumala sa Philippine El Niño Climate Impact Outlook sa UNDRR, sa miaging El Niño gikan sa 2023–2024, ang kapildihan sa agrikultura sa tibuok nasud milapas sa PHP15 bilyon. Kini resulta sa balik-balik nga hulaw, pagkabalda sa pagpananom ug irigasyon.",
+        "Nibalik na ang El Niño. Ug niadtong Septiyembre 2026, gideklara sa PAGASA nga ang panghitabo gilauman nga molambo ngadto sa usa ka “very strong”, o “Super” El Niño sa katapusang mga bulan sa 2026.",
       ],
     },
   },
@@ -146,23 +162,13 @@ const essayContent: EssayBlock[] = [
     paragraphs: {
       EN: [
         "Upon reading the news of an El Niño warning, I was interested in returning to Manolo Fortich to document how the locale would handle the climate event.",
-        "It was my first time back in Manolo Fortich in almost five years. Upon talking to the locals, whether it would be for an interview or to ask for directions, it was apparent I was no good at Bisaya. But most of them accommodated my linguistic ineptitude.",
-        "If my words failed, then perhaps images could speak for all of us. I invited all of the farming communities I visited to become participant photographers who would produce and share photos showing their daily lives. Their own smartphones were their cameras.",
-        "Through this, I wanted to collaborate with the farming communities; let them represent themselves and tell their own story.",
-        "They returned with images. Some they took while I was away, some before the project began. Some would explain their images on the spot for me to take note of, some wrote their own captions, others provided no caption at all.",
-        "The use of color in the photographs was also considered.",
-        "I decidedly shot in black-and-white. This was to emphasize that my images are mere photographic representations of Bukidnon farmers’ reality.",
-        "On the other hand, participant photographers could shoot in color, as color more closely represents their reality. Proximity to farm life is indicated through the photographs’ color (or lack thereof).",
+        "It was my first time back in Manolo Fortich in almost five years. Upon talking to the locals, whether it would be for an interview or to ask for directions, it was apparent I was still no good at Bisaya. But most of them accommodated my linguistic ineptitude.",
+        "If my words failed, then perhaps images could speak for all of us.",
       ],
       CEB: [
         "Pagkabasa nako sa balita bahin sa pasidaan sa El Niño, interesado ko nga mobalik sa Manolo Fortich aron idokumento kon unsaon pagdumala sa lugar ang panghitabo sa klima.",
-        "Mao kadto ang akong unang pagbalik sa Manolo Fortich sulod sa halos lima ka tuig. Sa akong pakighinabi sa mga lokal, para man kini sa usa ka interbyu o pagpangutana og direksyon, klaro nga dili ko maayo.Bisaya Apan kadaghanan niini nakapasayon ​​sa akong kakulang sa pinulongan.",
-        "Kon mapakyas ko sa pag-ingon, basin ang mga hulagway makasulti alang kanatong tanan. Gidapit nako ang tanang komunidad sa pagpanguma nga akong gibisitahan nga mahimong mga partisipanteng photographer nga mohimo ug mopaambit sa mga litrato nga nagpakita sa ilang adlaw-adlaw nga kinabuhi. Ang ilang kaugalingong mga smartphone mao ang ilang mga kamera.",
-        "Pinaagi niini, gusto nakong makigtambayayong sa mga komunidad sa mag-uuma; tugotan sila nga morepresentar sa ilang kaugalingon ug mosulti sa ilang kaugalingong istorya.",
-        "Nibalik sila nga may dala nga mga hulagway. Ang uban ilang gikuha samtang wala ko, ang uban sa wala pa magsugod ang proyekto. Ang uban mopasabot dayon sa ilang mga hulagway aron akong mamatikdan, ang uban nagsulat sa ilang kaugalingong mga caption, ang uban wala gyud mohatag og caption.",
-        "Gikonsiderar usab ang paggamit sa kolor sa mga litrato.",
-        "Ako gyud ang nagkuha og litrato gamit ang itom ug puti. Kini aron ipasiugda nga ang akong mga hulagway mga representasyon lamang sa litrato sa realidad sa mga mag-uuma sa Bukidnon.",
-        "Sa laing bahin, ang mga partisipanteng photographer nagkuha og litrato gamit ang kolor, kay ang kolor mas haom nga nagrepresentar sa ilang realidad. Ang kaduol sa kinabuhi sa umahan gipakita pinaagi sa mga kolor sa mga litrato (o ang kakulang niini).",
+        "Mao kadto ang akong unang pagbalik sa Manolo Fortich sulod sa halos lima ka tuig. Sa akong pakighinabi sa mga lokal, para man kini sa usa ka interbyu o pagpangutana og direksyon, klaro nga dili gihapon ko maayo Bisaya. Apan kadaghanan nila nakapasayon ​​sa akong kakulang sa pinulongan.",
+        "Kon mapakyas ko sa pagsulti, nan tingali ang mga imahe makasulti alang kanatong tanan.",
       ],
     },
   },
@@ -304,8 +310,8 @@ const essayContent: EssayBlock[] = [
         kind: "author",
         src: "/images/15.jpg",
         caption: {
-          EN: "Meanwhile, dinner is served in the household of Linda Lumintad, a 65-year-old farmer.",
-          CEB: "Samtang, ang panihapon gisilbi sa panimalay ni Linda Lumintad, usa ka 65 anyos nga mag-uuma.",
+          EN: "Dinner is served in the household of Linda Lumintad, a 65-year-old farmer.",
+          CEB: "Ang panihapon gisilbi sa panimalay ni Linda Lumintad, usa ka 65 anyos nga mag-uuma.",
         },
       },
       {
@@ -433,7 +439,7 @@ const essayContent: EssayBlock[] = [
         "According to Cania, the Municipal Agriculture Office (MAO) of Manolo Fortich have already received many reports of crop damage during the current El Niño cycle. “Those who planted earlier, around May, were safe because their crops could reach maturity, especially corn. But it’s difficult already for those who planted later on, from July to August. Those crops were really damaged.”",
         "For a community deeply rooted in agriculture, crop damage as a result of climate events like El Niño considerably impacts their livelihood and food security.",
         "Lenerio Sumuhoy, a farmer, forest guard, and member of the Higaonon, was still a child when he was working for the family farm. He shared that his family could ask neighbours to have some of their produce with no charge. But the rising cost of living over the years dictated the end of this practice. Now, they must buy the produce from their neighbours.",
-        "Sumuhoy, now 61, went to his bodega, a weathered bamboo hut that had served as his previous home, and took some ears of corn. It had been stunted as a result of both overheating and oversoaking. He also mentioned that the lack of fertilizer did not help.",
+        "Sumuhoy, now 61, went to his bodega, a weathered bamboo hut that served as his previous home, and took some ears of corn. The corn was stunted. He says it was a result of both overheating and oversoaking. The lack of fertilizer did not help, he adds.",
         "Sumuhoy says that despite the challenges, he continues to maintain the farming tradition, as his wish is to let his 10 children, one of which is on the brink of finishing their studies, inherit a fertile land.",
       ],
       CEB: [
@@ -467,8 +473,12 @@ const essayContent: EssayBlock[] = [
     paragraphs: {
       EN: [
         "The Super El Niño cycle is expected to persist into the first half of 2027.",
+        "I hope that our farmers do not bear the brunt of it alone in the next cropping.",
       ],
-      CEB: ["Ang Super El Nino magpapadayon hangtod sa unang katunga sa 2027."],
+      CEB: [
+        "Ang Super El Nino magpapadayon hangtod sa unang katunga sa 2027.",
+        "Nanghinaut ko nga ang atong mga mag-uuma dili mag-inusarang mag-antos sa kabug-at niini sa sunod nga mga pagpananom.",
+      ],
     },
   },
 
