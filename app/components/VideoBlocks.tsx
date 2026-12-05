@@ -21,7 +21,7 @@ export default function VideoBlocks({
         <TranslateTextAnimation
           animationKey={caption}
           as="figcaption"
-          className="caption-text text-theme-white mt-4 text-center max-w-3xl"
+          className="caption-text text-theme-white mt-4 text-center max-w-2xl"
         >
           {caption}
         </TranslateTextAnimation>
