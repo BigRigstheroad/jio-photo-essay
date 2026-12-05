@@ -10,6 +10,7 @@ import ScrollCrossfade, {
 } from "@/app/components/ScrollCrossfade"
 import { ParticipantVideo } from "@/app/components/ParticipantVideo"
 import Footer from "@/app/components/Footer"
+import TranslateTextAnimation from "@/app/components/TranslateTextAnimation"
 
 type LocalizedString = Record<Language, string>
 type LocalizedParagraphs = Record<Language, string[]>
@@ -538,7 +539,7 @@ export default function Home() {
         activeLang={activeLang}
         title={editorsNoteTitle}
         items={editorsNoteContent}
-        variant="lines" // Change to "bullets" if client prefers bulleted items
+        variant="lines"
       />
 
       <article className="">
@@ -547,16 +548,21 @@ export default function Home() {
             return (
               <div
                 key={block.id}
-                className="max-w-2xl mx-auto px-5 my-10 md:my-16 space-y-4 md:space-y-6"
+                className="max-w-3xl mx-auto px-5 my-10 md:my-16"
               >
-                {block.paragraphs[activeLang].map((paragraph, idx) => (
-                  <p
-                    key={idx}
-                    className="body-text leading-relaxed text-theme-white text-sm sm:text-base md:text-lg"
-                  >
-                    {paragraph}
-                  </p>
-                ))}
+                <TranslateTextAnimation
+                  animationKey={activeLang}
+                  className="space-y-4 md:space-y-6"
+                >
+                  {block.paragraphs[activeLang].map((paragraph, idx) => (
+                    <p
+                      key={idx}
+                      className="body-text leading-relaxed text-theme-white text-sm sm:text-base md:text-lg"
+                    >
+                      {paragraph}
+                    </p>
+                  ))}
+                </TranslateTextAnimation>
               </div>
             )
           }

@@ -9,6 +9,7 @@ import {
   useMotionValueEvent,
   MotionValue,
 } from "framer-motion"
+import TranslateTextAnimation from "./TranslateTextAnimation"
 
 export type CrossfadeStep =
   | {
@@ -191,12 +192,18 @@ function AuthorCaptionLayer({
   const opacity = useTransform(scrollYProgress, input, output)
 
   return (
-    <motion.p
+    <motion.div
       style={{ opacity }}
-      className="font-libre text-xs sm:text-sm md:text-lg lg:text-[22px] italic text-theme-white drop-shadow-md col-start-1 row-start-1 leading-relaxed"
+      className="col-start-1 row-start-1"
     >
-      {text}
-    </motion.p>
+      <TranslateTextAnimation
+        animationKey={text}
+        as="p"
+        className="font-libre text-xs sm:text-sm md:text-lg lg:text-[22px] italic text-theme-white drop-shadow-md leading-relaxed"
+      >
+        {text}
+      </TranslateTextAnimation>
+    </motion.div>
   )
 }
 
@@ -291,7 +298,7 @@ function ParticipantCardLayer({
         isActive ? "pointer-events-auto" : "pointer-events-none"
       }`}
     >
-      <div className="w-full flex flex-col items-center">
+      <figure className="w-full flex flex-col items-center">
         <div className="bg-offwhite w-fit max-w-[82vw] sm:max-w-sm md:max-w-md shadow-2xl flex flex-col items-center">
           {step.kind === "participant-photo" ? (
             <Image
@@ -326,11 +333,15 @@ function ParticipantCardLayer({
         </div>
 
         {step.caption && (
-          <p className="caption-text text-theme-white mt-3 md:mt-5 text-center max-w-xl text-xs sm:text-sm md:text-base leading-relaxed shadow-black drop-shadow-md">
+          <TranslateTextAnimation
+            animationKey={step.caption}
+            as="figcaption"
+            className="caption-text text-theme-white mt-3 md:mt-5 text-center max-w-xl text-xs sm:text-sm md:text-base leading-relaxed shadow-black drop-shadow-md"
+          >
             {step.caption}
-          </p>
+          </TranslateTextAnimation>
         )}
-      </div>
+      </figure>
     </motion.div>
   )
 }

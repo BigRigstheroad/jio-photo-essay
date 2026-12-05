@@ -1,3 +1,5 @@
+import TranslateTextAnimation from "./TranslateTextAnimation"
+
 export default function VideoBlocks({
   src,
   caption,
@@ -16,9 +18,13 @@ export default function VideoBlocks({
         className="w-full aspect-video bg-black shadow-lg"
       />
       {caption && (
-        <figcaption className="caption-text text-theme-white mt-4 text-center max-w-3xl">
+        <TranslateTextAnimation
+          animationKey={caption}
+          as="figcaption"
+          className="caption-text text-theme-white mt-4 text-center max-w-3xl"
+        >
           {caption}
-        </figcaption>
+        </TranslateTextAnimation>
       )}
     </figure>
   )

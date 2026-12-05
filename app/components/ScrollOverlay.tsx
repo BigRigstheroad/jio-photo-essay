@@ -2,6 +2,7 @@
 import { useRef } from "react"
 import Image from "next/image"
 import { motion, useScroll, useTransform } from "framer-motion"
+import TranslateTextAnimation from "./TranslateTextAnimation"
 
 interface ScrollOverlayProps {
   authorImg1: string
@@ -99,9 +100,13 @@ export default function ScrollOverlay({
             </div>
           </div>
           {participantCaption && (
-            <p className="caption-text text-theme-white mt-4 md:mt-5 text-center max-w-lg text-sm sm:text-base shadow-black drop-shadow-md">
+            <TranslateTextAnimation
+              animationKey={participantCaption}
+              as="p"
+              className="caption-text text-theme-white mt-4 md:mt-5 text-center max-w-lg text-sm sm:text-base shadow-black drop-shadow-md"
+            >
               {participantCaption}
-            </p>
+            </TranslateTextAnimation>
           )}
         </motion.div>
       </div>
