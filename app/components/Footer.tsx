@@ -1,4 +1,5 @@
 import { Language } from "@/app/components/LanguageToggle"
+import TranslateTextAnimation from "./TranslateTextAnimation"
 
 interface FooterProps {
   activeLang?: Language
@@ -9,7 +10,10 @@ export default function Footer({ activeLang = "EN" }: FooterProps) {
 
   return (
     <footer className="bg-theme-black text-theme-white p-8 mt-20 select-none">
-      <div className="max-w-4xl mx-auto flex flex-col items-center justify-center text-center">
+      <TranslateTextAnimation
+        animationKey={activeLang}
+        className="max-w-4xl mx-auto flex flex-col items-center justify-center text-center"
+      >
         <p className="footer-text mb-2">
           {activeLang === "CEB"
             ? `© ${year} Joaquin Gabriel P. Tugot & Participant Photographers. Ang tanang mga katungod gigahin.`
@@ -20,7 +24,7 @@ export default function Footer({ activeLang = "EN" }: FooterProps) {
             ? "Development ginugma ni Ricardo R. Rey III"
             : "Developed by Ricardo R. Rey III"}
         </p>
-      </div>
+      </TranslateTextAnimation>
     </footer>
   )
 }

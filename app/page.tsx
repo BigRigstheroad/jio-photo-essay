@@ -10,6 +10,7 @@ import ScrollCrossfade, {
 } from "@/app/components/ScrollCrossfade"
 import { ParticipantVideo } from "@/app/components/ParticipantVideo"
 import Footer from "@/app/components/Footer"
+import TranslateTextAnimation from "@/app/components/TranslateTextAnimation"
 
 type LocalizedString = Record<Language, string>
 type LocalizedParagraphs = Record<Language, string[]>
@@ -300,6 +301,20 @@ const essayContent: EssayBlock[] = [
     ],
   },
 
+  // text block: body paragraph 2
+  {
+    type: "text-block",
+    id: "body-text-2",
+    paragraphs: {
+      EN: [
+        "As nights fell, and I was with the farmers I visited, they would always offer me to join them in dinner. Fried fish and yellow corn rice were a few of the staple dishes. Linda Lumintad, one farmer I followed, would apologize, saying “this is the only food we have”. But being able to share the table with them was comforting. I felt at home.",
+      ],
+      CEB: [
+        "Samtang nagkagabii, ug uban ko sa mga mag-uuma nga akong gibisitahan, kanunay nila akong tanyagan nga mouban kanila sa panihapon. Ang tuyo ug ang yellow corn rice mao ang pipila sa mga putahe. Si Linda Lumintad, usa ka mag-uuma nga akong gisundan, mangayo og pasaylo, nga moingon nga “mao ra ni ang among pagkaon”. Apan ang pagpakig-ambit nila sa lamesa nakapahupay. Gibati nako nga naa ko sa akong kaugalingong panimalay.",
+      ],
+    },
+  },
+
   // crossfade sequence: img 15, 16
   {
     type: "scroll-crossfade",
@@ -326,10 +341,10 @@ const essayContent: EssayBlock[] = [
     ],
   },
 
-  // text block: body paragraph 2
+  // text block: body paragraph 3
   {
     type: "text-block",
-    id: "body-text-2",
+    id: "body-text-3",
     paragraphs: {
       EN: [
         "The seeds planted months ago have matured into crops ready for harvest.",
@@ -393,10 +408,10 @@ const essayContent: EssayBlock[] = [
     },
   },
 
-  // text block: body paragraph 3
+  // text block: body paragraph 4
   {
     type: "text-block",
-    id: "body-text-3",
+    id: "body-text-4",
     paragraphs: {
       EN: [
         "Other farmers skip farming during the day completely.",
@@ -428,10 +443,10 @@ const essayContent: EssayBlock[] = [
     },
   },
 
-  // text block: body paragraph 4
+  // text block: body paragraph 5
   {
     type: "text-block",
-    id: "body-text-4",
+    id: "body-text-5",
     paragraphs: {
       EN: [
         "Lumintad likens planting to making a shot; “sometimes you miss, other times you score.”",
@@ -469,7 +484,7 @@ const essayContent: EssayBlock[] = [
   // text block: ending line
   {
     type: "text-block",
-    id: "body-text-5",
+    id: "body-text-6",
     paragraphs: {
       EN: [
         "The Super El Niño cycle is expected to persist into the first half of 2027.",
@@ -524,7 +539,7 @@ export default function Home() {
         activeLang={activeLang}
         title={editorsNoteTitle}
         items={editorsNoteContent}
-        variant="lines" // Change to "bullets" if client prefers bulleted items
+        variant="lines"
       />
 
       <article className="">
@@ -533,16 +548,21 @@ export default function Home() {
             return (
               <div
                 key={block.id}
-                className="max-w-2xl mx-auto px-5 my-10 md:my-16 space-y-4 md:space-y-6"
+                className="max-w-3xl mx-auto px-5 my-10 md:my-16"
               >
-                {block.paragraphs[activeLang].map((paragraph, idx) => (
-                  <p
-                    key={idx}
-                    className="body-text leading-relaxed text-theme-white text-sm sm:text-base md:text-lg"
-                  >
-                    {paragraph}
-                  </p>
-                ))}
+                <TranslateTextAnimation
+                  animationKey={activeLang}
+                  className="space-y-4 md:space-y-6"
+                >
+                  {block.paragraphs[activeLang].map((paragraph, idx) => (
+                    <p
+                      key={idx}
+                      className="body-text leading-relaxed text-theme-white text-sm sm:text-base md:text-lg"
+                    >
+                      {paragraph}
+                    </p>
+                  ))}
+                </TranslateTextAnimation>
               </div>
             )
           }
