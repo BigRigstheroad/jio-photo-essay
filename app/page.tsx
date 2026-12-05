@@ -300,6 +300,20 @@ const essayContent: EssayBlock[] = [
     ],
   },
 
+  // text block: body paragraph 2
+  {
+    type: "text-block",
+    id: "body-text-2",
+    paragraphs: {
+      EN: [
+        "As nights fell, and I was with the farmers I visited, they would always offer me to join them in dinner. Fried fish and yellow corn rice were a few of the staple dishes. Linda Lumintad, one farmer I followed, would apologize, saying “this is the only food we have”. But being able to share the table with them was comforting. I felt at home.",
+      ],
+      CEB: [
+        "Samtang nagkagabii, ug uban ko sa mga mag-uuma nga akong gibisitahan, kanunay nila akong tanyagan nga mouban kanila sa panihapon. Ang tuyo ug ang yellow corn rice mao ang pipila sa mga putahe. Si Linda Lumintad, usa ka mag-uuma nga akong gisundan, mangayo og pasaylo, nga moingon nga “mao ra ni ang among pagkaon”. Apan ang pagpakig-ambit nila sa lamesa nakapahupay. Gibati nako nga naa ko sa akong kaugalingong panimalay.",
+      ],
+    },
+  },
+
   // crossfade sequence: img 15, 16
   {
     type: "scroll-crossfade",
@@ -326,10 +340,10 @@ const essayContent: EssayBlock[] = [
     ],
   },
 
-  // text block: body paragraph 2
+  // text block: body paragraph 3
   {
     type: "text-block",
-    id: "body-text-2",
+    id: "body-text-3",
     paragraphs: {
       EN: [
         "The seeds planted months ago have matured into crops ready for harvest.",
@@ -393,10 +407,10 @@ const essayContent: EssayBlock[] = [
     },
   },
 
-  // text block: body paragraph 3
+  // text block: body paragraph 4
   {
     type: "text-block",
-    id: "body-text-3",
+    id: "body-text-4",
     paragraphs: {
       EN: [
         "Other farmers skip farming during the day completely.",
@@ -428,10 +442,10 @@ const essayContent: EssayBlock[] = [
     },
   },
 
-  // text block: body paragraph 4
+  // text block: body paragraph 5
   {
     type: "text-block",
-    id: "body-text-4",
+    id: "body-text-5",
     paragraphs: {
       EN: [
         "Lumintad likens planting to making a shot; “sometimes you miss, other times you score.”",
