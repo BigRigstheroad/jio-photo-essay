@@ -73,13 +73,13 @@ export default function LanguageToggle({
       <AnimatePresence>
         {showFloating && (
           <motion.div
-            initial={{ opacity: 0, y: 10 }}
+            initial={{ opacity: 0, y: 0 }}
             animate={{ opacity: 1, y: 0 }}
-            exit={{ opacity: 0, y: 10 }}
+            exit={{ opacity: 0, y: 0 }}
             transition={{ duration: 0.2, ease: "easeOut" }}
             role="group"
             aria-label="Switch language"
-            className="fixed bottom-5 right-5 z-50 flex items-center px-4 py-2.5 bg-black/85 backdrop-blur-md border border-white/10 shadow-lg text-xs sm:text-sm font-libre text-theme-white select-none"
+            className="fixed bottom-5 right-5 z-50 flex items-center px-4 py-2.5 bg-theme-black backdrop-blur-md border border-white/10 shadow-lg text-xs sm:text-sm font-libre text-theme-white select-none"
           >
             <button
               type="button"
