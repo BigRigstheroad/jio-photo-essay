@@ -483,7 +483,7 @@ const essayContent: EssayBlock[] = [
   // text block: ending line
   {
     type: "text-block",
-    id: "body-text-5",
+    id: "body-text-6",
     paragraphs: {
       EN: [
         "The Super El Niño cycle is expected to persist into the first half of 2027.",
