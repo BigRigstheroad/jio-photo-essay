@@ -1,6 +1,7 @@
 "use client"
 import { useRef, useEffect } from "react"
 import { useInView } from "framer-motion"
+import TranslateTextAnimation from "@/app/components/TranslateTextAnimation"
 
 interface ParticipantVideoProps {
   src: string
@@ -48,9 +49,13 @@ export function ParticipantVideo({
       </div>
 
       {caption && (
-        <p className="caption-text text-theme-white mt-4 md:mt-6 text-center max-w-2xl text-sm sm:text-base">
+        <TranslateTextAnimation
+          animationKey={caption}
+          as="figcaption"
+          className="caption-text text-theme-white mt-4 md:mt-6 text-center max-w-3xl text-sm sm:text-base"
+        >
           {caption}
-        </p>
+        </TranslateTextAnimation>
       )}
     </div>
   )

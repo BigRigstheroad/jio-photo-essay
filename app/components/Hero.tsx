@@ -2,6 +2,7 @@
 import { useRef } from "react"
 import Image from "next/image"
 import { motion, useScroll, useTransform } from "framer-motion"
+import TranslateTextAnimation from "@/app/components/TranslateTextAnimation"
 // import Navbar from "./Navbar"
 
 interface HeroProps {
@@ -68,9 +69,13 @@ export default function Hero({ src, title, subtitle }: HeroProps) {
             <h1 className="hidden md:block h1-title text-theme-yellow md:text-4xl lg:text-5xl mb-2 drop-shadow-md">
               {title}
             </h1>
-            <h2 className="h2-subtitle text-theme-yellow text-xs sm:text-sm md:text-xl lg:text-2xl leading-snug drop-shadow-md">
+            <TranslateTextAnimation
+              animationKey={subtitle}
+              as="p"
+              className="h2-subtitle text-theme-yellow text-xs sm:text-sm md:text-xl lg:text-2xl leading-snug drop-shadow-md"
+            >
               {subtitle}
-            </h2>
+            </TranslateTextAnimation>
           </motion.div>
         </div>
       </div>

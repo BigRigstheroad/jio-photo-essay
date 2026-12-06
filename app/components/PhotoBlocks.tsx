@@ -1,4 +1,5 @@
 import Image from "next/image"
+import TranslateTextAnimation from "./TranslateTextAnimation"
 
 interface AuthorPhotoProps {
   src: string
@@ -86,9 +87,13 @@ export function ParticipantPhoto({
       </div>
 
       {caption && (
-        <p className="caption-text text-theme-white mt-3 md:mt-6 text-center max-w-2xl text-xs sm:text-sm md:text-base leading-relaxed">
+        <TranslateTextAnimation
+          animationKey={caption}
+          as="figcaption"
+          className="caption-text text-theme-white mt-3 md:mt-6 text-center max-w-2xl text-xs sm:text-sm md:text-base leading-relaxed"
+        >
           {caption}
-        </p>
+        </TranslateTextAnimation>
       )}
     </div>
   )
