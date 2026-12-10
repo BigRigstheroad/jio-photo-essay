@@ -10,6 +10,7 @@ import {
   MotionValue,
 } from "framer-motion"
 import TranslateTextAnimation from "./TranslateTextAnimation"
+import type { CSSProperties } from "react"
 
 export type CrossfadeStep =
   | {
@@ -264,8 +265,8 @@ function ParticipantCardLayer({
 
   const opacityOutput = exit ? [0, 0, 1, 1, 0, 0] : [0, 0, 1, 1]
   const yOutput = exit
-    ? ["100vh", "100vh", "0vh", "0vh", "-100vh", "-100vh"]
-    : ["100vh", "100vh", "0vh", "0vh"]
+    ? ["100%", "100%", "0%", "0%", "-100%", "-100%"]
+    : ["100%", "100%", "0%", "0%"]
 
   const opacity = useTransform(scrollYProgress, input, opacityOutput)
   const y = useTransform(scrollYProgress, input, yOutput)
@@ -309,7 +310,7 @@ function ParticipantCardLayer({
               quality={90}
               draggable={false}
               style={{ width: "auto", height: "auto" }}
-              className="max-w-[82vw] sm:max-w-sm md:max-w-md max-h-[48vh] md:max-h-[55vh] object-contain bg-offblack"
+              className="max-w-[82vw] sm:max-w-sm md:max-w-md max-h-[45dvh] md:max-h-[55vh] object-contain bg-offblack"
               sizes="(max-width: 768px) 82vw, 448px"
             />
           ) : (
@@ -321,7 +322,7 @@ function ParticipantCardLayer({
               playsInline
               loop
               muted
-              className="w-auto h-auto max-w-[82vw] sm:max-w-sm md:max-w-md max-h-[48vh] md:max-h-[55vh] object-contain bg-offblack"
+              className="max-w-[82vw] sm:max-w-sm md:max-w-md max-h-[45dvh] md:max-h-[55vh] object-contain bg-offblack"
             />
           )}
 
@@ -365,19 +366,25 @@ export default function ScrollCrossfade({
 
   const { computed, totalBeats } = useMemo(() => buildTimeline(steps), [steps])
 
-  const dynamicHeight = `${totalBeats * 180}vh`
+  // for mobile screens: 95svh of scroll travel per beat transition (adjust 95 up/down to taste!!)
+  const mobileHeight = `${100 + Math.max(totalBeats - 1, 0) * 95}svh`
+  const desktopHeight = `${totalBeats * 180}vh`
 
   return (
     <div
       ref={containerRef}
-      className="relative w-full my-16 md:my-20 bg-offblack select-none"
-      style={{ height: dynamicHeight }}
+      style={
+        {
+          "--mobile-height": mobileHeight,
+          "--desktop-height": desktopHeight,
+        } as CSSProperties
+      }
+      className="relative w-full my-10 md:my-20 bg-offblack select-none h-(--mobile-height) md:h-(--desktop-height)"
     >
-      <div className="sticky top-0 h-screen w-full overflow-hidden flex items-center justify-center bg-linear-to-b from-offblack via-theme-black to-offblack">
-        <div className="relative z-10 w-full max-w-[177.78vh] aspect-video mx-auto">
-          <div className="pointer-events-none absolute bottom-full inset-x-[-50vw] h-[50vh] bg-linear-to-b from-offblack via-neutral-900 to-theme-black z-0" />
-          <div className="pointer-events-none absolute top-full inset-x-[-50vw] h-[50vh] bg-linear-to-t from-offblack via-neutral-900 to-theme-black z-0" />
-
+      <div className="sticky top-0 h-dvh w-full overflow-hidden flex items-center justify-center bg-linear-to-b from-offblack via-theme-black to-offblack">
+        <div className="relative z-10 w-full max-w-[177.78dvh] aspect-video mx-auto">
+          <div className="pointer-events-none absolute bottom-full inset-x-[-50vw] h-[50dvh] bg-linear-to-b from-offblack via-neutral-900 to-theme-black z-0" />
+          <div className="pointer-events-none absolute top-full inset-x-[-50vw] h-[50dvh] bg-linear-to-t from-offblack via-neutral-900 to-theme-black z-0" />
           <Image
             src={steps[0].src}
             alt="Crossfade base layer"
