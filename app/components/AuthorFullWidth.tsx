@@ -1,7 +1,5 @@
 "use client"
-import { useRef } from "react"
 import Image from "next/image"
-import { useScroll } from "framer-motion"
 import TranslateTextAnimation from "./TranslateTextAnimation"
 
 interface AuthorFullWidthProps {
@@ -13,22 +11,12 @@ export default function AuthorFullWidth({
   src,
   caption,
 }: AuthorFullWidthProps) {
-  const containerRef = useRef<HTMLDivElement>(null)
-
-  useScroll({
-    target: containerRef,
-    offset: ["start start", "end end"],
-  })
-
   return (
-    <div
-      ref={containerRef}
-      className="relative h-[200vh] w-full my-16 md:my-20 bg-offblack select-none"
-    >
-      <div className="sticky top-0 h-screen w-full overflow-hidden flex items-center justify-center bg-linear-to-b from-offblack via-theme-black to-offblack">
-        <div className="relative w-full max-w-[177.78vh] aspect-video mx-auto">
-          <div className="pointer-events-none absolute bottom-full inset-x-[-50vw] h-[50vh] bg-linear-to-b from-offblack via-neutral-900 to-theme-black z-0" />
-          <div className="pointer-events-none absolute top-full inset-x-[-50vw] h-[50vh] bg-linear-to-t from-offblack via-neutral-900 to-theme-black z-0" />
+    <div className="relative h-[135svh] md:h-[200vh] w-full my-10 md:my-20 bg-offblack select-none">
+      <div className="sticky top-0 h-dvh w-full overflow-hidden flex items-center justify-center bg-linear-to-b from-offblack via-theme-black to-offblack">
+        <div className="relative w-full max-w-[177.78dvh] aspect-video mx-auto">
+          <div className="pointer-events-none absolute bottom-full inset-x-[-50vw] h-[50dvh] bg-linear-to-b from-offblack via-neutral-900 to-theme-black z-0" />
+          <div className="pointer-events-none absolute top-full inset-x-[-50vw] h-[50dvh] bg-linear-to-t from-offblack via-neutral-900 to-theme-black z-0" />
 
           <Image
             src={src}

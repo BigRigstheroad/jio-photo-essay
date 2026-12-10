@@ -29,8 +29,9 @@ export default function ScrollVideoOverlay({
   const yOffset = useTransform(
     scrollYProgress,
     [0.2, 0.4, 0.7, 0.9],
-    ["100vh", "0vh", "0vh", "-100vh"],
+    ["100dvh", "0dvh", "0dvh", "-100dvh"],
   )
+
   const bgDarkenOpacity = useTransform(
     scrollYProgress,
     [0.2, 0.4, 0.7, 0.9],
@@ -53,9 +54,9 @@ export default function ScrollVideoOverlay({
   return (
     <div
       ref={containerRef}
-      className="relative h-[400vh] w-full bg-theme-black my-20"
+      className="relative h-[220svh] md:h-[400vh] w-full bg-theme-black my-12 md:my-20"
     >
-      <div className="sticky top-0 h-screen w-full overflow-hidden flex items-center justify-center">
+      <div className="sticky top-0 h-dvh w-full overflow-hidden flex items-center justify-center">
         <Image
           src={authorImg1}
           alt="Author's perspective background 1"
