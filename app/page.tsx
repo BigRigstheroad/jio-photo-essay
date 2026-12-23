@@ -1,90 +1,90 @@
-"use client"
-import { useState, useMemo } from "react"
-import Hero from "@/app/components/Hero"
-import LanguageToggle, { Language } from "@/app/components/LanguageToggle"
-import EditorsNote from "./components/EditorsNote"
-import AuthorFullWidth from "@/app/components/AuthorFullWidth"
-import { AuthorPhoto, ParticipantPhoto } from "@/app/components/PhotoBlocks"
+"use client";
+import { useState, useMemo } from "react";
+import Hero from "@/app/components/Hero";
+import LanguageToggle, { Language } from "@/app/components/LanguageToggle";
+import EditorsNote from "./components/EditorsNote";
+import AuthorFullWidth from "@/app/components/AuthorFullWidth";
+import { AuthorPhoto, ParticipantPhoto } from "@/app/components/PhotoBlocks";
 import ScrollCrossfade, {
   CrossfadeStep,
-} from "@/app/components/ScrollCrossfade"
-import { ParticipantVideo } from "@/app/components/ParticipantVideo"
-import Footer from "@/app/components/Footer"
-import TranslateTextAnimation from "@/app/components/TranslateTextAnimation"
+} from "@/app/components/ScrollCrossfade";
+import { ParticipantVideo } from "@/app/components/ParticipantVideo";
+import Footer from "@/app/components/Footer";
+import TranslateTextAnimation from "@/app/components/TranslateTextAnimation";
 
-type LocalizedString = Record<Language, string>
-type LocalizedParagraphs = Record<Language, string[]>
+type LocalizedString = Record<Language, string>;
+type LocalizedParagraphs = Record<Language, string[]>;
 
 type LocalizedCrossfadeStep =
   | {
-      kind: "author"
-      src: string
-      caption?: LocalizedString
+      kind: "author";
+      src: string;
+      caption?: LocalizedString;
     }
   | {
-      kind: "participant-photo"
-      src: string
-      copyright: string
-      caption?: LocalizedString
+      kind: "participant-photo";
+      src: string;
+      copyright: string;
+      caption?: LocalizedString;
     }
   | {
-      kind: "participant-video"
-      src: string
-      copyright: string
-      caption?: LocalizedString
-    }
+      kind: "participant-video";
+      src: string;
+      copyright: string;
+      caption?: LocalizedString;
+    };
 
 type EssayBlock =
   | {
-      type: "text-block"
-      id: string
-      paragraphs: LocalizedParagraphs
+      type: "text-block";
+      id: string;
+      paragraphs: LocalizedParagraphs;
     }
   | {
-      type: "author-full-width"
-      id: string
-      src: string
-      caption: LocalizedString
+      type: "author-full-width";
+      id: string;
+      src: string;
+      caption: LocalizedString;
     }
   | {
-      type: "author-photo"
-      id: string
-      src: string
-      alt: string
-      caption?: LocalizedString
-      aspectRatio?: "4/3" | "16/9" | "3/2" | "3/4"
+      type: "author-photo";
+      id: string;
+      src: string;
+      alt: string;
+      caption?: LocalizedString;
+      aspectRatio?: "4/3" | "16/9" | "3/2" | "3/4";
     }
   | {
-      type: "participant-photo"
-      id: string
-      src: string
-      alt: string
-      copyright: string
-      caption?: LocalizedString
+      type: "participant-photo";
+      id: string;
+      src: string;
+      alt: string;
+      copyright: string;
+      caption?: LocalizedString;
     }
   | {
-      type: "participant-video"
-      id: string
-      src: string
-      copyright: string
-      caption?: LocalizedString
+      type: "participant-video";
+      id: string;
+      src: string;
+      copyright: string;
+      caption?: LocalizedString;
     }
   | {
-      type: "scroll-crossfade"
-      id: string
-      steps: LocalizedCrossfadeStep[]
-      showLabel?: boolean
-    }
+      type: "scroll-crossfade";
+      id: string;
+      steps: LocalizedCrossfadeStep[];
+      showLabel?: boolean;
+    };
 
 const heroSubtitle: LocalizedString = {
   EN: "The Lives of Bukidnon Farmers Amid Changing Climates",
   CEB: "Ang Kinabuhi sa mga Mag-uuma sa Bukidnon Taliwala sa Nag-usab-usab nga Klima",
-}
+};
 
 const editorsNoteTitle: Record<Language, string> = {
   EN: "HOW WE ‘MAKIGDUYOG’",
   CEB: "GIUNSA NATO ANG ‘MAKIGDUYOG’",
-}
+};
 
 const editorsNoteContent: Record<Language, string[]> = {
   EN: [
@@ -105,7 +105,7 @@ const editorsNoteContent: Record<Language, string[]> = {
     "Itom ug puti ang akong mga hulagway, ug ang sa mga partisipante kay dekolor.",
     "Kining biswal nga pag-atiman dili lang magsilbi aron mailhan kung kinsa ang nagkuha sa usa ka piho nga imahe. Gipili nako ang pagkuha og litrato nga itom ug puti aron matabangan ang akong kaugalingon nga masuhid ang hubo nga kamatuoran niining mga tawhana. Sa laing bahin, gitugotan nako ang mga partisipante nga magkuha og litrato nga kolor aron ipasiugda ang ilang mga panan-aw isip mga tawo sa sulod sa yuta sa umahan.",
   ],
-}
+};
 
 const essayContent: EssayBlock[] = [
   // intro text
@@ -163,12 +163,12 @@ const essayContent: EssayBlock[] = [
     paragraphs: {
       EN: [
         "Upon reading the news of an El Niño warning, I was interested in returning to Manolo Fortich to document how the locale would handle the climate event.",
-        "It was my first time back in Manolo Fortich in almost five years. Upon talking to the locals, whether it would be for an interview or to ask for directions, it was apparent I was still no good at Bisaya. But most of them accommodated my linguistic ineptitude.",
+        "It was my first time back in Manolo Fortich in almost five years. Upon talking to the locals, whether it would be for an interview or to ask for directions, it was apparent I was still no good at Bisaya. Luckily for me, most of them accommodated my linguistic ineptitude.",
         "If my words failed, then perhaps images could speak for all of us.",
       ],
       CEB: [
         "Pagkabasa nako sa balita bahin sa pasidaan sa El Niño, interesado ko nga mobalik sa Manolo Fortich aron idokumento kon unsaon pagdumala sa lugar ang panghitabo sa klima.",
-        "Mao kadto ang akong unang pagbalik sa Manolo Fortich sulod sa halos lima ka tuig. Sa akong pakighinabi sa mga lokal, para man kini sa usa ka interbyu o pagpangutana og direksyon, klaro nga dili gihapon ko maayo Bisaya. Apan kadaghanan nila nakapasayon ​​sa akong kakulang sa pinulongan.",
+        "Mao kadto ang akong unang pagbalik sa Manolo Fortich sulod sa halos lima ka tuig. Sa akong pakighinabi sa mga lokal, para man kini sa usa ka interbyu o pagpangutana og direksyon, klaro nga dili gihapon ko maayo Bisaya. Maayo na lang kay kadaghanan niini nakatubag sa akong kakulang sa pinulongan.",
         "Kon mapakyas ko sa pagsulti, nan tingali ang mga imahe makasulti alang kanatong tanan.",
       ],
     },
@@ -214,8 +214,8 @@ const essayContent: EssayBlock[] = [
         src: "/images/7.jpg",
         copyright: "© Flor 2026 | ‘Makigduyog sa Yuta’",
         caption: {
-          EN: "[No Caption]",
-          CEB: "[No Caption]",
+          EN: "Flor, Resane’s wife, also photographed their everyday lives. She took this picture of Resane showing the pig feeds: crumbles mixed with water, which Resane often mixes by hand.",
+          CEB: "Si Flor, asawa ni Resane, nagkuha usab og litrato sa ilang adlaw-adlaw nga kinabuhi. Gikuhaan niya kini og litrato ni Resane nga nagpakita sa mga pagkaon sa baboy: mga durog nga gisagol sa tubig, nga kanunay gisagol ni Resane gamit ang iyang kamot.",
         },
       },
       {
@@ -307,10 +307,14 @@ const essayContent: EssayBlock[] = [
     id: "body-text-2",
     paragraphs: {
       EN: [
-        "As nights fell, and I was with the farmers I visited, they would always offer me to join them in dinner. Fried fish and yellow corn rice were a few of the staple dishes. Linda Lumintad, one farmer I followed, would apologize, saying “this is the only food we have”. But being able to share the table with them was comforting. I felt at home.",
+        "Families come together to have dinner as night falls.",
+        "I regularly found myself at the dining tables of the farmers I followed. In particular, I spent many evenings eating with Linda Lumintad, a 65-year-old farmer. Fried fish, pancit (noodles), and yellow corn rice were some of the dishes she shared with me. “Kain.” she would tell me with warmness and a bit of urgency, while handing me a plate.",
+        "At one point she apologized, saying “this is all the food we have”. But those meals with her and her family were a great source of comfort for me amidst all the work.",
       ],
       CEB: [
-        "Samtang nagkagabii, ug uban ko sa mga mag-uuma nga akong gibisitahan, kanunay nila akong tanyagan nga mouban kanila sa panihapon. Ang tuyo ug ang yellow corn rice mao ang pipila sa mga putahe. Si Linda Lumintad, usa ka mag-uuma nga akong gisundan, mangayo og pasaylo, nga moingon nga “mao ra ni ang among pagkaon”. Apan ang pagpakig-ambit nila sa lamesa nakapahupay. Gibati nako nga naa ko sa akong kaugalingong panimalay.",
+        "Magtapok ang mga pamilya aron manihapon samtang nagkagabii.",
+        "Kanunay kong makauban sa mga kan-anan sa mga mag-uuma nga akong gisundan. Ilabi na, daghang gabii kong nakig-uban ni Linda Lumintad sa pagpangaon, usa ka 65 anyos nga mag-uuma. Ang piniritong isda, pancit (pansit), ug yellow corn rice mao ang pipila sa mga putahe nga iyang gipaambit kanako. “Kain,” ingon niya kanako nga mainiton ug medyo nagdali, samtang gitunol niya kanako ang usa ka plato.",
+        "Sa usa ka punto nangayo siyag pasaylo, nga nag-ingon “pasensya ka na at ito lang pagkain namin”. Apan kadtong mga pagkaon uban niya ug sa iyang pamilya usa ka dakong kahupayan para nako taliwala sa tanang trabaho.",
       ],
     },
   },
@@ -325,7 +329,7 @@ const essayContent: EssayBlock[] = [
         kind: "author",
         src: "/images/15.jpg",
         caption: {
-          EN: "Dinner is served in the household of Linda Lumintad, a 65-year-old farmer.",
+          EN: "Dinner is served in the household of Linda Lumintad.",
           CEB: "Ang panihapon gisilbi sa panimalay ni Linda Lumintad, usa ka 65 anyos nga mag-uuma.",
         },
       },
@@ -453,16 +457,16 @@ const essayContent: EssayBlock[] = [
         "Current climate conditions, along with El Niño, worsens the odds of farmers.",
         "According to Cania, the Municipal Agriculture Office (MAO) of Manolo Fortich have already received many reports of crop damage during the current El Niño cycle. “Those who planted earlier, around May, were safe because their crops could reach maturity, especially corn. But it’s difficult already for those who planted later on, from July to August. Those crops were really damaged.”",
         "For a community deeply rooted in agriculture, crop damage as a result of climate events like El Niño considerably impacts their livelihood and food security.",
-        "Lenerio Sumuhoy, a farmer, forest guard, and member of the Higaonon, was still a child when he was working for the family farm. He shared that his family could ask neighbours to have some of their produce with no charge. But the rising cost of living over the years dictated the end of this practice. Now, they must buy the produce from their neighbours.",
+        "Lenerio Sumuhoy, a farmer, forest guard, and member of the Higaonon, was still a child when he was working for his family farm in the mountainous barangay of Guilang-guilang. He shared that his family could ask neighbours to have some of their produce with no charge. But the rising cost of living over the years dictated the end of this practice. Now, they must buy the produce from their neighbours.",
         "Sumuhoy, now 61, went to his bodega, a weathered bamboo hut that served as his previous home, and took some ears of corn. The corn was stunted. He says it was a result of both overheating and oversoaking. The lack of fertilizer did not help, he adds.",
-        "Sumuhoy says that despite the challenges, he continues to maintain the farming tradition, as his wish is to let his 10 children, one of which is on the brink of finishing their studies, inherit a fertile land.",
+        "Sumuhoy says that despite the challenges, he continues to maintain the farming tradition, as his wish is to let his 10 children, one of whom is nearly finished with their studies, inherit a fertile land.",
       ],
       CEB: [
         "Gitandi ni Lumintad ang pagtanom sa usa ka tira; “usahay masipyat ka, usahay maka-iskor ka.”",
         "Ang kasamtangang kahimtang sa klima, uban sa El Niño, mograbe ang tsansa sa mga mag-uuma.",
         "Sumala ni Cania, ang Municipal Agriculture Office (MAO) sa Manolo Fortich adunay nakadawat na og daghang mga report sa kadaot sa mga tanom atol sa kasamtangang El Niño cycle. “Kadtong mga nagtanom og sayo, mga Mayo, luwas tungod kay ang ilang mga tanom mahimong mohinog, labi na ang mais. Apan lisod na alang niadtong mga nagtanom og ulahi, gikan sa Hulyo hangtod Agosto. Kadtong mga tanom nadaot gyud.”",
         "Alang sa usa ka komunidad nga lawom nga nakagamot sa agrikultura, ang kadaot sa mga tanom tungod sa mga panghitabo sa klima sama sa El Niño adunay dakong epekto sa ilang panginabuhian ug seguridad sa pagkaon.",
-        "Si Lenerio Sumuhoy, usa ka mag-uuma, guwardiya sa kalasangan, ug miyembro sa Higaonon, bata pa sa dihang nagtrabaho siya sa umahan sa pamilya. Gipaambit niya nga ang iyang pamilya makapangayo sa mga silingan nga makakuha sa ilang mga produkto nga walay bayad. Apan ang nagkataas nga gasto sa panginabuhi sa daghang katuigan nagdikta sa katapusan niini nga praktis. Karon, kinahanglan na nilang paliton ang mga produkto gikan sa ilang mga silingan.",
+        "Si Lenerio Sumuhoy, usa ka mag-uuma, guwardiya sa lasang, ug miyembro sa Higaonon, bata pa sa dihang nagtrabaho siya sa umahan sa ilang pamilya sa bukirong barangay sa Guilang-guilang. Gipaambit niya nga ang iyang pamilya makapangayo sa mga silingan nga makakuha sa ilang mga produkto nga walay bayad. Apan ang nagkataas nga gasto sa panginabuhi sa daghang katuigan nagdikta sa katapusan niini nga praktis. Karon, kinahanglan na nilang paliton ang mga produkto gikan sa ilang mga silingan.",
         "Si Sumuhoy, nga karon 61 anyos na, miadto sa iyang bodega, usa ka payag nga kawayan nga kaniadto iyang gipuy-an, ug nanguha og pipila ka uhay sa mais. Kini na-stuck tungod sa sobrang kainit ug pagkabasa. Nahisgotan usab niya nga ang kakulang sa abono wala makatabang.",
         "Matod ni Sumuhoy nga bisan pa sa mga hagit, padayon niyang gipadayon ang tradisyon sa pagpanguma, kay ang iyang pangandoy mao nga ang iyang 10 ka mga anak, nga usa niini hapit na mahuman sa ilang pagtuon, makapanunod og tabunok nga yuta.",
       ],
@@ -504,23 +508,23 @@ const essayContent: EssayBlock[] = [
     src: "/images/26.jpg",
     caption: { EN: "", CEB: "" },
   },
-]
+];
 
 export default function Home() {
-  const [activeLang, setActiveLang] = useState<Language>("EN")
+  const [activeLang, setActiveLang] = useState<Language>("EN");
 
   const localizedStepsByBlockId = useMemo(() => {
-    const map: Record<string, CrossfadeStep[]> = {}
+    const map: Record<string, CrossfadeStep[]> = {};
     for (const block of essayContent) {
       if (block.type === "scroll-crossfade") {
         map[block.id] = block.steps.map((step) => ({
           ...step,
           caption: step.caption ? step.caption[activeLang] : undefined,
-        }))
+        }));
       }
     }
-    return map
-  }, [activeLang])
+    return map;
+  }, [activeLang]);
 
   return (
     <main className="min-h-screen bg-offblack select-none">
@@ -564,7 +568,7 @@ export default function Home() {
                   ))}
                 </TranslateTextAnimation>
               </div>
-            )
+            );
           }
 
           if (block.type === "author-full-width") {
@@ -574,7 +578,7 @@ export default function Home() {
                 src={block.src}
                 caption={block.caption[activeLang]}
               />
-            )
+            );
           }
 
           if (block.type === "author-photo") {
@@ -586,7 +590,7 @@ export default function Home() {
                 caption={block.caption?.[activeLang]}
                 aspectRatio={block.aspectRatio}
               />
-            )
+            );
           }
 
           if (block.type === "participant-photo") {
@@ -598,7 +602,7 @@ export default function Home() {
                 copyright={block.copyright}
                 caption={block.caption?.[activeLang]}
               />
-            )
+            );
           }
 
           if (block.type === "participant-video") {
@@ -609,7 +613,7 @@ export default function Home() {
                 copyright={block.copyright}
                 caption={block.caption?.[activeLang]}
               />
-            )
+            );
           }
 
           if (block.type === "scroll-crossfade") {
@@ -619,14 +623,14 @@ export default function Home() {
                 steps={localizedStepsByBlockId[block.id]}
                 showLabel={block.showLabel}
               />
-            )
+            );
           }
 
-          return null
+          return null;
         })}
       </article>
 
       <Footer activeLang={activeLang} />
     </main>
-  )
+  );
 }
