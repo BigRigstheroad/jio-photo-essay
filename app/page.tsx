@@ -222,8 +222,8 @@ const essayContent: EssayBlock[] = [
         kind: "author",
         src: "/images/8.jpg",
         caption: {
-          EN: "Meanwhile, Flor, Resane’s wife, sorts out the drying laundry on a clothesline.",
-          CEB: "Samtang, si Flor, asawa ni Resane, nag-ayos sa mga labhan nga gipauga sa sampayan.",
+          EN: "Meanwhile, Flor sorts out the drying laundry on a clothesline.",
+          CEB: "Samtang, gihapsay ni Flor ang mga labhan nga gipauga sa sampayan.",
         },
       },
       {
