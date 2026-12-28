@@ -419,11 +419,11 @@ const essayContent: EssayBlock[] = [
     paragraphs: {
       EN: [
         "Other farmers skip farming during the day completely.",
-        "Lumintad works with her son, Ren, around 6 in the evening. She says that it gets really hot when working during the midday, so working at night or early morning, around 4:00AM, lets them avoid the heat. Additionally, working while the sun is down is what her schedule often permits. With the help of her son and his phone’s flashlight, they navigate the corn field in near-darkness.",
+        "Lumintad works with her son, Ren, around 6 in the evening. She says that it gets really hot when working during the midday, so working at night or early morning, around 4:00AM, lets them avoid the heat. Additionally, working while the sun is down is what her schedule often permits. With the help of Ren and his phone’s flashlight, they navigate the corn field in near-darkness.",
       ],
       CEB: [
         "Ang ubang mga mag-uuma hingpit nga molikay sa pagpanguma panahon sa adlaw.",
-        "Si Lumintad nagtrabaho uban sa iyang anak nga si Ren, mga alas 6 sa gabii. Matod niya nga init kaayo kon magtrabaho sa udto, mao nga ang pagtrabaho sa gabii o sayo sa buntag, mga alas 4:00 sa buntag, makatabang nila nga malikayan ang kainit. Dugang pa, ang pagtrabaho sa gabii o sayo sa buntag mao ang kasagarang gitugot sa iyang iskedyul.",
+        "Si Lumintad nagtrabaho uban sa iyang anak nga si Ren, mga alas 6 sa gabii. Matod niya nga init kaayo kon magtrabaho sa udto, mao nga ang pagtrabaho sa gabii o sayo sa buntag, mga alas 4:00 sa buntag, makatabang nila nga malikayan ang kainit. Dugang pa, ang pagtrabaho sa gabii o sayo sa buntag mao ang kasagarang gitugot sa iyang iskedyul. Uban sa tabang ni Ren ug sa flashlight sa iyang telepono, naglakaw sila latas sa maisan sa kahimtang nga halos ngitngit na kaayo.",
       ],
     },
   },
