@@ -419,7 +419,7 @@ const essayContent: EssayBlock[] = [
     paragraphs: {
       EN: [
         "Other farmers skip farming during the day completely.",
-        "Lumintad works with her son, Ren, around 6 in the evening. She says that it gets really hot when working during the midday, so working at night or early morning, around 4:00AM, lets them avoid the heat. Additionally, working at night or early morning is what her schedule often permits.",
+        "Lumintad works with her son, Ren, around 6 in the evening. She says that it gets really hot when working during the midday, so working at night or early morning, around 4:00AM, lets them avoid the heat. Additionally, working while the sun is down is what her schedule often permits. With the help of her son and his phone’s flashlight, they navigate the corn field in near-darkness.",
       ],
       CEB: [
         "Ang ubang mga mag-uuma hingpit nga molikay sa pagpanguma panahon sa adlaw.",
